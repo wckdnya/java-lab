@@ -1,4 +1,4 @@
-//create a student class and display detils usinf object
+//1. write a java program to create a Student class and display student details using an object.
 public class Student {
     String name;
     String rno;
@@ -8,8 +8,8 @@ public class Student {
     }
     public static void main(String[] args){
         Student s=new Student();
-        s.name ="Ananya";
-        s.rno = "AP25110070175";
+        s.name ="nya";
+        s.rno = "123";
         s.display();
 
     }
