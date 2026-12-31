@@ -1,16 +1,16 @@
 //4. write a java program to demonstrate thread priorities.
 //123
-class MyThread extends Thread {
+class MyThread4 extends Thread {
     public void run() {
         System.out.println(getName() + " priority: " + getPriority());
     }
 }
 
-public class Main {
+public class Main4 {
     public static void main(String[] args) {
-        MyThread t1 = new MyThread();
-        MyThread t2 = new MyThread();
-        MyThread t3 = new MyThread();
+        MyThread4 t1 = new MyThread4();
+        MyThread4 t2 = new MyThread4();
+        MyThread4 t3 = new MyThread4();
 
         t1.setPriority(Thread.MIN_PRIORITY);
         t2.setPriority(Thread.NORM_PRIORITY);

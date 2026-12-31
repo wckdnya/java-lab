@@ -20,7 +20,7 @@ class Shared {
     }
 }
 
-public class Main {
+public class Main6 {
     public static void main(String[] args) {
         Shared s = new Shared();
 

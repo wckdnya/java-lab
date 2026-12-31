@@ -7,7 +7,7 @@ class Counter {
     }
 }
 
-public class Main {
+public class Main5 {
     public static void main(String[] args) throws InterruptedException {
         Counter c = new Counter();
         Runnable task = () -> {
