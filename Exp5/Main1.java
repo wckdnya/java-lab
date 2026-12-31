@@ -1,9 +1,9 @@
 //1. write a java program to demonstrate the use of this to refer to instance variables.
 //123
-class Student {
+class Student1 {
     String name;
     int age;
-    Student(String name, int age) {
+    Student1(String name, int age) {
         this.name = name;
         this.age = age;
     }
@@ -13,8 +13,8 @@ class Student {
     }
 }
 
-public class Main {
+public class Main1 {
     public static void main(String[] args) {
-        Student s1 = new Student("nya", 18);
+        Student1 s1 = new Student1("nya", 18);
         s1.display();
     }

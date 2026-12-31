@@ -1,12 +1,12 @@
 //2. write a java program to call one constructor from another using this().
 //123
-class Student {
+class Student2 {
     String name;
     int age;
-    Student() {
+    Student2() {
         this("Unknown", 0);
     }
-    Student(String name, int age) {
+    Student2(String name, int age) {
         this.name = name;
         this.age = age;
     }
@@ -16,10 +16,10 @@ class Student {
     }
 }
 
-public class Main {
+public class Main2 {
     public static void main(String[] args) {
-        Student s1 = new Student();
-        Student s2 = new Student("nya", 18);
+        Student2 s1 = new Student2();
+        Student2 s2 = new Student2("nya", 18);
         s1.display();
         s2.display();
     }

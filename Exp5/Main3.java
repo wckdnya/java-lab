@@ -1,10 +1,10 @@
 //3. write a java program to access a parent-class variable using super.
 //123
-class Person {
+class Person3 {
     String name = "Person Name";
 }
 
-class Student extends Person {
+class Student3 extends Person3 {
     String name = "Student Name";
     void display() {
         System.out.println("Child name: " + name);
@@ -12,8 +12,8 @@ class Student extends Person {
     }
 }
 
-public class Main {
+public class Main3 {
     public static void main(String[] args) {
-        Student s1 = new Student();
+        Student3 s1 = new Student3();
         s1.display();
     }
