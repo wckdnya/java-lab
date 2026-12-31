@@ -1,6 +1,6 @@
 //4. write a java program to find the minimum and maximum marks.
 //123
-class Student {
+class Student4 {
     int[] marks = {85, 90, 78, 92, 88};
 
     void findMinMax() {
@@ -15,9 +15,9 @@ class Student {
     }
 }
 
-public class Main {
+public class Main4 {
     public static void main(String[] args) {
-        Student s1 = new Student();
+        Student4 s1 = new Student4();
         s1.findMinMax();
     }
 }

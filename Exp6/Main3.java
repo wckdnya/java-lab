@@ -1,6 +1,6 @@
 //3. write a java program to calculate the average of student marks.
 //123
-class Student {
+class Student3 {
     int[] marks = {85, 90, 78, 92, 88};
 
     void average() {
@@ -13,9 +13,9 @@ class Student {
     }
 }
 
-public class Main {
+public class Main3 {
     public static void main(String[] args) {
-        Student s1 = new Student();
+        Student3 s1 = new Student3();
         s1.average();
     }
 }

@@ -1,6 +1,6 @@
 //6. write a java program to calculate the standard deviation of student marks.
 //123
-class Student {
+class Student6 {
     int[] marks = {85, 90, 78, 92, 88};
 
     void standardDeviation() {
@@ -22,9 +22,9 @@ class Student {
     }
 }
 
-public class Main {
+public class Main6 {
     public static void main(String[] args) {
-        Student s1 = new Student();
+        Student6 s1 = new Student6();
         s1.standardDeviation();
     }
 }

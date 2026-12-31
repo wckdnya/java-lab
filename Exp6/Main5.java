@@ -2,7 +2,7 @@
 //123
 import java.util.Arrays;
 
-class Student {
+class Student5 {
     int[] marks = {85, 90, 78, 92, 88};
 
     void median() {
@@ -19,9 +19,9 @@ class Student {
     }
 }
 
-public class Main {
+public class Main5 {
     public static void main(String[] args) {
-        Student s1 = new Student();
+        Student5 s1 = new Student5();
         s1.median();
     }
 }
