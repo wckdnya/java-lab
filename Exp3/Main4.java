@@ -1,8 +1,8 @@
 //4. write a java program to demonstrate the this keyword.
-class Student {
+class Student4 {
     String name;
     String rollno;
-    Student(String name, String rollno) {
+    Student4(String name, String rollno) {
         this.name = name;
         this.rollno = rollno;
     }
@@ -12,9 +12,9 @@ class Student {
         System.out.println("Roll No: " + rollno);
     }
 }
-class Main {
+class Main4 {
     public static void main(String[] args) {
-        Student s = new Student("nya", "123");
+        Student4 s = new Student4("nya", "123");
 
         s.display();
     }

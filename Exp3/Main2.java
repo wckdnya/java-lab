@@ -1,5 +1,5 @@
 //2. write a java program in which a teacher enters student marks and the student views the marks.
-class Student {
+class Student2 {
     String name = "nya";
     String rollno = "123";
     int marks;
@@ -11,16 +11,16 @@ class Student {
     }
 }
 
-class Teacher {
-    void enterMarks(Student s, int marks) {
+class Teacher2 {
+    void enterMarks(Student2 s, int marks) {
         s.marks = marks;
     }
 }
 
-class Main {
+class Main2 {
     public static void main(String[] args) {
-        Student s = new Student();
-        Teacher t = new Teacher();
+        Student2 s = new Student2();
+        Teacher2 t = new Teacher2();
 
         t.enterMarks(s, 90);
         s.viewMarks();

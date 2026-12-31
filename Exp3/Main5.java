@@ -1,5 +1,5 @@
 //5. write a java program to demonstrate static members using student details.
-class Student {
+class Student5 {
     String name = "nya";
     String rollno = "123";
     int marks = 90;
@@ -12,9 +12,9 @@ class Student {
     }
 }
 
-class Main {
+class Main5 {
     public static void main(String[] args) {
-        Student s = new Student();
+        Student5 s = new Student5();
 
         s.display();
     }
