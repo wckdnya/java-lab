@@ -1,5 +1,5 @@
 //1. write a java program to create a Student class and display student details using an object.
-public class Student {
+public class Main1 {
     String name;
     String rno;
     void display(){
@@ -7,7 +7,7 @@ public class Student {
         System.out.println("RollNumber: "+rno);
     }
     public static void main(String[] args){
-        Student s=new Student();
+        Main1 s=new Main1();
         s.name ="nya";
         s.rno = "123";
         s.display();

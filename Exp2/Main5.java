@@ -1,6 +1,6 @@
 //5. write a java program to perform simple string operations such as length, reverse, uppercase and lowercase.
 //123
-class Main {
+class Main5 {
     public static void main(String[] args) {
         String str="Hello Everone";
         System.out.println("Length: "+ str.length());
