@@ -17,7 +17,7 @@ class Bike extends Vehicle {
     }
 }
 
-public class DynamicMethodDispatchDemo {
+public class Main5 {
     public static void main(String[] args) {
         Vehicle v;
         v = new Car();

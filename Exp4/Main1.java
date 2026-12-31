@@ -1,8 +1,8 @@
 //1. single inheritance
-class Animal {
+class Animal1 {
     String name;
 
-    Animal(String name) {
+    Animal1(String name) {
         this.name = name;
     }
 
@@ -11,8 +11,8 @@ class Animal {
     }
 }
 
-class Dog extends Animal {
-    Dog(String name) {
+class Dog1 extends Animal1 {
+    Dog1(String name) {
         super(name);
     }
 
@@ -21,9 +21,9 @@ class Dog extends Animal {
     }
 }
 
-public class SingleInheritanceDemo {
+public class Main1 {
     public static void main(String[] args) {
-        Dog d = new Dog("Tommy");
+        Dog1 d = new Dog1("Tommy");
         d.eat();
         d.bark();
     }

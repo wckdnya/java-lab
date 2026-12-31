@@ -17,7 +17,7 @@ class Developer extends Employee {
     }
 }
 
-public class RuntimePolymorphismDemo {
+public class Main4 {
     public static void main(String[] args) {
         Employee e1 = new Manager();
         Employee e2 = new Developer();

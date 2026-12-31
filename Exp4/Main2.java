@@ -1,23 +1,23 @@
 //2. multilevel inheritance
-class Animal {
+class Animal2 {
     void eat() {
         System.out.println("This animal eats food.");
     }
 }
 
-class Dog extends Animal {
+class Dog2 extends Animal2 {
     void bark() {
         System.out.println("The dog barks.");
     }
 }
 
-class Puppy extends Dog {
+class Puppy extends Dog2 {
     void weep() {
         System.out.println("The puppy weeps.");
     }
 }
 
-public class MultilevelInheritanceDemo {
+public class Main2 {
     public static void main(String[] args) {
         Puppy p = new Puppy();
         p.eat();
